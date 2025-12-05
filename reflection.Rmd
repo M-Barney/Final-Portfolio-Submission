@@ -1,0 +1,28 @@
+---
+title: "Website Deployment Reflection"
+# If group comment the line below
+author: "Mya Barney, 664970746"
+
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    theme: sandstone
+---
+
+## Website Information
+
+**Live Website URL:** https://yourusername.github.io/repository-name
+**GitHub Repository URL:** https://github.com/yourusername/repository-name
+**Project Type:** [Individual Portfolio / Individual Website / Group
+Website]
+
+## Reflection
+
+[Write in less than 200 words a  reflection of your experience building and 
+deploying this
+website]
+
+## Website Overview
+
+[Briefly describe what your website contains in less than 75 words]
+

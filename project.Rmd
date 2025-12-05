@@ -1,0 +1,50 @@
+---
+title: "Projects"
+---
+
+### Featured Project
+
+*Business Data Analysis Report*
+
+
+### 🔍 Statistical Exploration Project
+
+**Business Challenge:** The central business challenge was to transform a raw, incomplete dataset into meaningful insights that could support data-driven decision-making. The organization needed clarity on performance patterns across key categories, trends over time, and factors that may influence operational or strategic outcomes. Without a structured analysis, these patterns were difficult to identify, limiting the ability to make informed decisions. The project addressed this challenge by cleaning the data, generating relevant metrics, and creating visual analytics to reveal opportunities, risks, and actionable insights.
+
+**My Approach:**
+
+Methodology
+
+I began by cleaning and preparing the dataset, removing missing or invalid entries and converting variables into appropriate formats. Using R and the tidyverse workflow, I performed descriptive statistics to understand the structure of the data and created aggregated business metrics through grouping and summarization techniques. I then developed visual analyses using ggplot2 to identify trends, category differences, and relationships among variables. All analytical steps were documented in a reproducible workflow using R Markdown.
+
+Analytical Techniques
+
+My analysis combined descriptive statistics, data aggregation, and exploratory data visualization. I used functions such as group_by(), summarise(), and aggregate() to compute meaningful business metrics, while visual techniques like bar charts, line plots, and scatterplots helped reveal underlying patterns. These methods enabled a clear examination of category differences, time-based trends, and variable relationships.
+
+Key Findings
+
+The analysis revealed noticeable differences across key groups and categories, highlighting areas of uneven performance or distribution. Several visualizations showed clear trends over time, suggesting potential growth, decline, or seasonal patterns. Additionally, relationships between certain variables became evident, offering insights that could inform future operational or strategic decisions.
+
+**Key Skills Demonstrated:**
+
+Key Skills Demonstrated
+
+Throughout the project, I demonstrated strong data wrangling skills, applying tidyverse pipelines to clean and organize the dataset efficiently. I showcased analytical reasoning through the creation of relevant metrics and visualizations, and I translated technical results into clear business insights. My work also reflected competency in reproducible reporting through R Markdown and version control practices.
+
+Technical Capabilities
+
+The project highlights my ability to write efficient R code for data manipulation, visualization, and automated reporting. I utilized key packages such as dplyr and ggplot2 to conduct and communicate the analysis, and I leveraged R Markdown to generate professional documents and web pages. My workflow emphasizes reproducibility, clarity, and well-structured code.
+
+Business Insights
+
+This analysis demonstrates my ability to connect data patterns to real business implications. I identified trends, risks, and opportunities that could influence decision-making, emphasizing how differences across categories or time periods might affect performance. My insights focus on using data to guide strategy, improve operations, and support evidence-based planning.
+
+**Tools Used:** R, dplyr (data cleaning and manipulation)ggplot2 (visualization)readr / tidyr (data import and tidying)rmarkdown (report generation)knitr (document compilation)
+
+[📊 View Full Analysis](project1.html)
+
+---
+
+
+[← Back to Home](index.html)
+
